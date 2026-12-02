@@ -103,14 +103,14 @@
       "bucket": "steady"
     },
     {
-      "symbol": "PG",
-      "price": 172.02000427246094,
-      "ann_vol": 0.1841,
-      "atr_pct": 1.61,
-      "sma50": 159.45,
-      "sma200": 150.89,
-      "rsi14": 59.2,
-      "beta": -0.13,
+      "symbol": "ROKU",
+      "price": 160.52000427246094,
+      "ann_vol": 0.1685,
+      "atr_pct": 1.76,
+      "sma50": 155.33,
+      "sma200": 148.32,
+      "rsi14": 61.5,
+      "beta": -0.09,
       "bucket": "steady"
     }
   ]
